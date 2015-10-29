@@ -1,0 +1,1 @@
+Use http://cssbricks.com/design/scheduling-animation-dribbble/ with https://github.com/brentvatne/react-native-svg
